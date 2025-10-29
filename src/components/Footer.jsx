@@ -1,10 +1,10 @@
 import { FaEnvelope, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 
 const socialLinks = [
-  { href: "https://www.github.com/ramxcodes", icon: <FaGithub /> },
-  { href: "https://www.linkedin.com/in/ramxcodes", icon: <FaLinkedin /> },
-  { href: "mailto:ramkrishnaswarnkar99@gmail.com", icon: <FaEnvelope /> },
-  { href: "https://www.twitter.com/ramxcodes", icon: <FaTwitter /> },
+  { href: "https://www.github.com/dev0jha", icon: <FaGithub /> },
+  { href: "https://www.linkedin.com/in/devhariojha", icon: <FaLinkedin /> },
+  { href: "mailto:ojha6773@gmail.com", icon: <FaEnvelope /> },
+  { href: "https://www.twitter.com/dev0jha", icon: <FaTwitter /> },
 ];
 
 const Footer = () => {
@@ -12,10 +12,10 @@ const Footer = () => {
     <footer className="w-screen bg-[#FF4654] py-4 text-black">
       <div className="container mx-auto flex flex-col items-center justify-between gap-4 px-4 md:flex-row">
         <a
-          href="https://www.github.com/ramxcodes"
+          href="https://www.github.com/dev0jha"
           className="text-center text-sm font-light md:text-left"
         >
-          ©Ramxcodes 2024. All rights reserved
+          ©dev0jha 2025. All rights reserved
         </a>
 
         <div className="flex justify-center gap-4  md:justify-start">
@@ -37,7 +37,7 @@ const Footer = () => {
           target="_blank"
           className="text-center text-sm font-light hover:underline md:text-right"
         >
-          © 2024 Riot Games, Inc. All Rights Reserved.
+          © 2025 Riot Games, Inc. All Rights Reserved.
         </a>
       </div>
     </footer>

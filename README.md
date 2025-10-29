@@ -1,10 +1,10 @@
-# Valorant Remastered
+# Valorant ReVamo
 
-Welcome to **Valorant Remastered**, a visually captivating and engaging web application built using **React**, **Tailwind CSS**, and **GSAP**. This project is a redesign of the Valorant website, featuring stunning animations and seamless user interactions.
+Welcome to **Valorant ReVamo**, a visually captivating and engaging web application built using **React**, **Tailwind CSS**, and **GSAP**. This project is a redesign of the Valorant website, featuring stunning animations and seamless user interactions.
 
 ## 🎮 Project Overview
 
-Valorant Remastered is a fan-made project showcasing a remastered version of the Valorant website. It combines modern design principles, smooth animations, and responsive layouts to deliver an immersive experience. The application highlights the world of Valorant, its gameplay, and the lore that keeps players engaged.
+Valorant ReVamo is a fan-made project showcasing a remastered version of the Valorant website. It combines modern design principles, smooth animations, and responsive layouts to deliver an immersive experience. The application highlights the world of Valorant, its gameplay, and the lore that keeps players engaged.
 
 ### ⚡ Features
 
@@ -64,7 +64,7 @@ Valorant Remastered is a fan-made project showcasing a remastered version of the
 
 9. **Footer**
    - Contact Us
-   - Copyright ©2024 Ramxcodes and Riot Games.
+      - Copyright ©2024 dev0jha and Riot Games.
 
 ---
 
@@ -86,8 +86,8 @@ Ensure you have the following installed:
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ramxcodes/valorant-remastered.git
-   cd valorant-remastered
+   git clone https://github.com/dev0jha/Valorant-ReVamo.git
+   cd Valorant-ReVamo
    ```
 2. Install dependencies:
    ```bash
